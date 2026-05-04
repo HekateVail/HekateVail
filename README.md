@@ -1,16 +1,15 @@
-## Hi there 👋
+<div align="center">
+<h2>Hi There, Welcome to my Github profile!</h2> 
+</div>
 
-<!--
-**HekateVail/HekateVail** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center" width="50">
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=35&pause=1000&color=BA21D2&center=true&width=435&lines=Frontend+Developer" alt="Typing SVG" /></a>
+</div>
 
-Here are some ideas to get you started:
+🎨 Frontend Developer en práctica <br>
+También estoy formándome por separado en Inteligencia Artificial 🤖 y Ciberseguridad 🔒
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📌 Este perfil está en proceso de mejora mientras voy explorando distintas áreas.
+Poco a poco iré subiendo proyectos de frontend, experimentos con IA y ejercicios de seguridad.
+
+🌱 Aprendiendo sin prisa, explorando sin límite.
